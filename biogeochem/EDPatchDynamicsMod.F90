@@ -901,7 +901,7 @@ contains
                                         currentSite%imort_carbonflux(currentCohort%pft) = &
                                              currentSite%imort_carbonflux(currentCohort%pft) + &
                                              (nc%n * ED_val_understorey_death / hlm_freq_day ) * &
-                                             total_c * days_per_sec * years_per_day * ha_per_m2 ! g_per_kg * 
+                                             total_c * g_per_kg * days_per_sec * years_per_day * ha_per_m2
 
                                         currentSite%imort_abg_flux(currentCohort%size_class, currentCohort%pft) = &
                                              currentSite%imort_abg_flux(currentCohort%size_class, currentCohort%pft) + &
@@ -1240,7 +1240,7 @@ contains
                                              currentSite%imort_carbonflux(currentCohort%pft) + &
                                              (nc%n * currentPatch%fract_ldist_not_harvested * &
                                              logging_coll_under_frac/ hlm_freq_day ) * &
-                                             total_c * days_per_sec * years_per_day * ha_per_m2 !  * g_per_kg
+                                             total_c * g_per_kg * days_per_sec * years_per_day * ha_per_m2
 
                                         currentSite%imort_abg_flux(currentCohort%size_class, currentCohort%pft) = &
                                              currentSite%imort_abg_flux(currentCohort%size_class, currentCohort%pft) + &
